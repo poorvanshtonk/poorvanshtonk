@@ -55,8 +55,11 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=poorvanshtonk&show_icons=true&hide_border=false&border_color=1E293B&border_radius=16&bg_color=070A12&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1&rank_icon=github" height="168" alt="GitHub Stats"/>&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=poorvanshtonk&layout=compact&hide_border=false&border_color=1E293B&border_radius=16&bg_color=070A12&title_color=38BDF8&text_color=CBD5E1&langs_count=6" height="168" alt="Top Languages"/>
+<img src="https://streak-stats.demolab.com/?user=poorvanshtonk&hide_border=false&background=070A12&border=1E293B&stroke=1E293B&ring=38BDF8&fire=C084FC&currStreakLabel=38BDF8&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&border_radius=16" width="100%" alt="GitHub Contribution Streak"/>
+
+<br/><br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=poorvanshtonk&theme=github_dark" width="49%" alt="GitHub Profile Stats"/>&nbsp;<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=poorvanshtonk&theme=github_dark" width="49%" alt="Top Languages by Repository"/>
 
 <br/><br/>
 
