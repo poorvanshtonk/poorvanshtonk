@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/poorvanshtonk/poorvanshtonk/main/profile-hero.svg" alt="Poorvansh Tonk — toolkit: technology, AI, security, cloud, and craft" width="100%" />
+  <img src="https://raw.githubusercontent.com/poorvanshtonk/poorvanshtonk/main/toolkit-hero.svg" alt="Poorvansh Tonk — toolkit: technology, AI, security, cloud, and craft" width="100%" />
 </p>
 
 <p align="center"><sub>THE TOOLKIT &nbsp;·&nbsp; SKILLS AND TOOLS FROM MY PORTFOLIO</sub></p>
