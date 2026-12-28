@@ -1,38 +1,192 @@
-<p align="center"><img src="https://raw.githubusercontent.com/poorvanshtonk/poorvanshtonk/main/toolkit-hero-neon.svg" width="100%" alt="Poorvansh Tonk’s neon toolkit map: 52 skills across seven disciplines" /></p>
+<div align="center">
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=850&height=48&lines=Languages+%26+Core+CS;Frontend+%26+Backend;Databases+%26+Platforms;Cybersecurity+%26+Labs;Cloud+%26+DevOps;Creative+%26+Leadership;AI%2C+Models+%26+IDEs" alt="Animated toolkit disciplines" /></p>
+<img src="assets/hero.svg" width="100%" alt="Poorvansh Tonk — independent builder, curious by default."/>
 
-<p align="center"><img src="https://skillicons.dev/icons?i=python,typescript,javascript,react,tailwind,nodejs,express,flask,postgres,mysql,mongodb,supabase,aws,gcp,docker,git&perline=8&theme=dark" alt="Toolkit icons for programming, web, databases, and cloud" /></p>
+<br/>
 
-<p align="center"><sub>CHOOSE A DISCIPLINE</sub><br /><a href="#toolkit-01"><img src="https://img.shields.io/badge/01-Languages%20%26%20Core%20CS-0D1117?style=flat-square&amp;labelColor=00F7FF" alt="Jump to Languages & Core CS" /></a> &nbsp; <a href="#toolkit-02"><img src="https://img.shields.io/badge/02-Frontend%20%26%20Backend-0D1117?style=flat-square&amp;labelColor=8B5CF6" alt="Jump to Frontend & Backend" /></a> &nbsp; <a href="#toolkit-03"><img src="https://img.shields.io/badge/03-Databases%20%26%20Platforms-0D1117?style=flat-square&amp;labelColor=D946EF" alt="Jump to Databases & Platforms" /></a> &nbsp; <a href="#toolkit-04"><img src="https://img.shields.io/badge/04-Cybersecurity%20%26%20Labs-0D1117?style=flat-square&amp;labelColor=38BDF8" alt="Jump to Cybersecurity & Labs" /></a> &nbsp; <a href="#toolkit-05"><img src="https://img.shields.io/badge/05-Cloud%20%26%20DevOps-0D1117?style=flat-square&amp;labelColor=00F7FF" alt="Jump to Cloud & DevOps" /></a> &nbsp; <a href="#toolkit-06"><img src="https://img.shields.io/badge/06-Creative%20%26%20Leadership-0D1117?style=flat-square&amp;labelColor=8B5CF6" alt="Jump to Creative & Leadership" /></a> &nbsp; <a href="#toolkit-07"><img src="https://img.shields.io/badge/07-AI,%20Models%20%26%20IDEs-0D1117?style=flat-square&amp;labelColor=D946EF" alt="Jump to AI, Models & IDEs" /></a></p>
+<a href="https://poorvansh.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-00E5FF?style=for-the-badge&logo=vercel&logoColor=07111B" /></a>
+<a href="https://github.com/poorvanshtonk?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-111827?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="mailto:mr.poorvansh@gmail.com"><img src="https://img.shields.io/badge/CONTACT-111827?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+<br/><br/>
+
+`PRODUCT THINKING` &nbsp; / &nbsp; `ENGINEERING` &nbsp; / &nbsp; `EXPERIMENTS`
+
+</div>
 
 ---
 
-<a id="toolkit-01"></a>
-<h2 align="center"><img src="https://raw.githubusercontent.com/poorvanshtonk/poorvanshtonk/main/toolkit-icons-neon/core.svg" width="34" height="34" alt="" /> &nbsp; 01 / Languages & Core CS</h2>
-<p align="center"><kbd>Python</kbd> &nbsp; <kbd>TypeScript</kbd> &nbsp; <kbd>JavaScript</kbd> &nbsp; <kbd>SQL</kbd> &nbsp; <kbd>HTML</kbd> &nbsp; <kbd>CSS</kbd> &nbsp; <kbd>DSA</kbd> &nbsp; <kbd>Networking</kbd></p>
+<table>
+<tr>
+<td width="62%" valign="top">
 
-<a id="toolkit-02"></a>
-<h2 align="center"><img src="https://raw.githubusercontent.com/poorvanshtonk/poorvanshtonk/main/toolkit-icons-neon/build.svg" width="34" height="34" alt="" /> &nbsp; 02 / Frontend & Backend</h2>
-<p align="center"><kbd>React</kbd> &nbsp; <kbd>Tailwind CSS</kbd> &nbsp; <kbd>Bootstrap</kbd> &nbsp; <kbd>Node.js</kbd> &nbsp; <kbd>Express</kbd> &nbsp; <kbd>Flask</kbd></p>
+## Not here to collect badges.
 
-<a id="toolkit-03"></a>
-<h2 align="center"><img src="https://raw.githubusercontent.com/poorvanshtonk/poorvanshtonk/main/toolkit-icons-neon/data.svg" width="34" height="34" alt="" /> &nbsp; 03 / Databases & Platforms</h2>
-<p align="center"><kbd>PostgreSQL</kbd> &nbsp; <kbd>MySQL</kbd> &nbsp; <kbd>MongoDB</kbd> &nbsp; <kbd>Neon DB</kbd> &nbsp; <kbd>Supabase</kbd> &nbsp; <kbd>MySQL Workbench</kbd> &nbsp; <kbd>NoSQL</kbd></p>
+I'm **Poorvansh** — a student, builder and curious mind drawn to the space where technology meets real-world problems.
 
-<a id="toolkit-04"></a>
-<h2 align="center"><img src="https://raw.githubusercontent.com/poorvanshtonk/poorvanshtonk/main/toolkit-icons-neon/security.svg" width="34" height="34" alt="" /> &nbsp; 04 / Cybersecurity & Labs</h2>
-<p align="center"><kbd>Kali Linux</kbd> &nbsp; <kbd>Wireshark</kbd> &nbsp; <kbd>Burp Suite</kbd> &nbsp; <kbd>Nmap</kbd> &nbsp; <kbd>Cisco Packet Tracer</kbd> &nbsp; <kbd>TryHackMe</kbd> &nbsp; <kbd>Hack The Box</kbd></p>
+I like taking things apart to understand how they work, then putting ideas back together as products, experiments or systems people can actually use.
 
-<a id="toolkit-05"></a>
-<h2 align="center"><img src="https://raw.githubusercontent.com/poorvanshtonk/poorvanshtonk/main/toolkit-icons-neon/cloud.svg" width="34" height="34" alt="" /> &nbsp; 05 / Cloud & DevOps</h2>
-<p align="center"><kbd>AWS</kbd> &nbsp; <kbd>Google Cloud</kbd> &nbsp; <kbd>Render</kbd> &nbsp; <kbd>Docker</kbd> &nbsp; <kbd>Git</kbd> &nbsp; <kbd>GitHub</kbd></p>
+My current orbit includes **AI, cybersecurity, product engineering and startups**. I enjoy the technical work, but I'm equally interested in the decisions behind what gets built and why.
 
-<a id="toolkit-06"></a>
-<h2 align="center"><img src="https://raw.githubusercontent.com/poorvanshtonk/poorvanshtonk/main/toolkit-icons-neon/craft.svg" width="34" height="34" alt="" /> &nbsp; 06 / Creative & Leadership</h2>
-<p align="center"><kbd>Canva</kbd> &nbsp; <kbd>Product Management</kbd> &nbsp; <kbd>Entrepreneurship</kbd> &nbsp; <kbd>Public Speaking</kbd> &nbsp; <kbd>Teamwork</kbd> &nbsp; <kbd>Problem-Solving</kbd></p>
+Currently studying at **Newton School of Technology × Rishihood University**.
 
-<a id="toolkit-07"></a>
-<h2 align="center"><img src="https://raw.githubusercontent.com/poorvanshtonk/poorvanshtonk/main/toolkit-icons-neon/ai.svg" width="34" height="34" alt="" /> &nbsp; 07 / AI, Models & IDEs</h2>
-<p align="center"><kbd>Cursor</kbd> &nbsp; <kbd>Gemini</kbd> &nbsp; <kbd>Claude</kbd> &nbsp; <kbd>ChatGPT</kbd> &nbsp; <kbd>Kimi AI</kbd> &nbsp; <kbd>Hermes</kbd> &nbsp; <kbd>OpenRouter</kbd> &nbsp; <kbd>AgentRouter</kbd> &nbsp; <kbd>Ollama</kbd> &nbsp; <kbd>Generative AI</kbd> &nbsp; <kbd>Pandas</kbd> &nbsp; <kbd>Matplotlib</kbd></p>
+</td>
+<td width="38%" valign="top">
 
+<img src="assets/divider.svg" width="100%" alt="Decorative cyan grid"/>
+
+### CURRENT MODE
+
+```text
+STATUS      Building
+FOCUS       AI / Security
+EXPLORING   Systems & products
+APPROACH    Learn → Build → Iterate
+LOCATION    India
+```
+
+<img src="https://komarev.com/ghpvc/?username=poorvanshtonk&style=flat-square&color=00DDF5&label=PROFILE+VISITS" />
+
+</td>
+</tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" alt="Section divider"/>
+
+## Selected work <sub> / 01</sub>
+
+*Projects, not just technology lists.*
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="assets/collabrio.svg" width="100%" alt="Collabrio project artwork"/>
+
+### Collabrio BetaVerse
+
+**Where ideas meet execution.**
+
+Building towards an operating system for startups — bringing founders, builders, mentors and opportunities into one ecosystem.
+
+`PRODUCT` `STARTUPS` `REACT` `TYPESCRIPT`
+
+<a href="https://collabrio.in">Explore Collabrio ↗</a>
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/sentinel.svg" width="100%" alt="BlueMoon Sentinel project artwork"/>
+
+### BlueMoon Sentinel
+
+**Security through engineering.**
+
+A security-focused project exploring CVE patch auditing, offline telemetry analysis and privacy-conscious repository checks.
+
+`CYBERSECURITY` `PYTHON` `AUTOMATION`
+
+<a href="https://github.com/poorvanshtonk/bluemoon-sentinel">View repository ↗</a>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+<img src="assets/nexa.svg" width="100%" alt="Nexa AI project artwork"/>
+
+### Nexa AI
+
+**Exploring useful intelligence.**
+
+An ongoing personal exploration of local language models, conversational assistants and agentic workflows — experimenting with how AI systems can become practical tools.
+
+`PYTHON` `FLASK` `OLLAMA` `LLMS`
+
+</td>
+</tr>
+</table>
+
+---
+
+## The workshop <sub> / 02</sub>
+
+Not every experiment becomes a product. Some become prototypes, some become lessons, and some open doors to better questions.
+
+<a href="https://github.com/poorvanshtonk?tab=repositories">Browse all repositories ↗</a>
+
+---
+
+## Tools I reach for <sub> / 03</sub>
+
+<div align="center">
+
+**BUILD**
+
+<img src="https://skillicons.dev/icons?i=python,typescript,javascript,react,nodejs,express,flask&theme=dark" />
+
+<br/><br/>
+
+**DATA · INFRASTRUCTURE · SYSTEMS**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,docker,git,linux&theme=dark" />
+
+<br/><br/>
+
+**AI · SECURITY · EXPLORATION**
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,kali,bash&theme=dark" />
+
+<br/>
+
+<sub>Also exploring Ollama, Gemini, Claude, OpenRouter, Burp Suite, Wireshark and Nmap.</sub>
+
+</div>
+
+---
+
+## Beyond the terminal <sub> / 04</sub>
+
+| Field note | What it looks like |
+|:--|:--|
+| **Community** | SOCS organizer and overall lead for Hack The Hunt 3.0 |
+| **Google** | Google Student Ambassador; engaging with the student developer ecosystem |
+| **Entrepreneurship** | Building Collabrio BetaVerse and learning product execution |
+| **Communication** | Debate, public speaking, leadership and bringing people together |
+
+---
+
+## The activity log <sub> / 05</sub>
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=poorvanshtonk&show_icons=true&hide_border=true&bg_color=080E18&title_color=00DDF5&icon_color=00DDF5&text_color=D7E3EC&rank_icon=github" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=poorvanshtonk&layout=compact&hide_border=true&bg_color=080E18&title_color=00DDF5&text_color=D7E3EC&langs_count=6" height="165" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=poorvanshtonk&bg_color=080E18&color=00DDF5&line=00AFCB&point=FFFFFF&area=true&hide_border=true&custom_title=THE%20BUILD%20LOG" width="100%" />
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/poorvanshtonk/poorvanshtonk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## Have a good problem? Let's talk.
+
+I'm interested in ambitious ideas, thoughtful engineering and people who enjoy making things happen.
+
+<a href="https://poorvansh.vercel.app">PORTFOLIO</a> &nbsp; · &nbsp;
+<a href="https://github.com/poorvanshtonk">GITHUB</a> &nbsp; · &nbsp;
+<a href="mailto:mr.poorvansh@gmail.com">EMAIL</a>
+
+<br/><br/>
+
+<sub>STAY CURIOUS. SHIP THINGS. REPEAT.</sub>
+
+</div>
