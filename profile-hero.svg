@@ -1,44 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
-  <title id="title">Poorvansh Tonk — founder, student, builder</title>
-  <desc id="desc">An editorial dark-purple profile banner with warm gold typography and a subtle orbital particle field.</desc>
+  <title id="title">Poorvansh Tonk — toolkit</title>
+  <desc id="desc">A dark editorial skill-atlas banner in the portfolio palette of plum, cream, and warm gold.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#07080d"/><stop offset=".58" stop-color="#10101b"/><stop offset="1" stop-color="#1a0d21"/>
     </linearGradient>
-    <radialGradient id="ambient">
-      <stop stop-color="#51406e" stop-opacity=".42"/><stop offset="1" stop-color="#1b1c33" stop-opacity="0"/>
-    </radialGradient>
+    <radialGradient id="ambient"><stop stop-color="#51406e" stop-opacity=".42"/><stop offset="1" stop-color="#1b1c33" stop-opacity="0"/></radialGradient>
     <pattern id="grain" width="54" height="54" patternUnits="userSpaceOnUse">
-      <circle cx="6" cy="8" r="1" fill="#eeeae1" fill-opacity=".22"/>
-      <circle cx="34" cy="27" r=".8" fill="#d9b779" fill-opacity=".25"/>
-      <circle cx="48" cy="6" r=".7" fill="#b9a1ff" fill-opacity=".28"/>
-      <circle cx="16" cy="45" r=".7" fill="#eeeae1" fill-opacity=".16"/>
+      <circle cx="6" cy="8" r="1" fill="#eeeae1" fill-opacity=".22"/><circle cx="34" cy="27" r=".8" fill="#d9b779" fill-opacity=".25"/><circle cx="48" cy="6" r=".7" fill="#b9a1ff" fill-opacity=".28"/><circle cx="16" cy="45" r=".7" fill="#eeeae1" fill-opacity=".16"/>
     </pattern>
-    <mask id="orbit-mask">
-      <ellipse cx="936" cy="186" rx="252" ry="130" fill="white" transform="rotate(-17 936 186)"/>
-    </mask>
+    <mask id="orbit-mask"><ellipse cx="936" cy="186" rx="252" ry="130" fill="white" transform="rotate(-17 936 186)"/></mask>
   </defs>
   <rect width="1200" height="420" rx="24" fill="url(#bg)"/>
   <circle cx="948" cy="157" r="320" fill="url(#ambient)"/>
   <rect x="665" y="32" width="535" height="302" fill="url(#grain)" mask="url(#orbit-mask)" opacity=".8"/>
   <ellipse cx="938" cy="184" rx="244" ry="116" fill="none" stroke="#d9b779" stroke-opacity=".34" transform="rotate(-17 938 184)"/>
   <ellipse cx="938" cy="184" rx="178" ry="80" fill="none" stroke="#b9a1ff" stroke-opacity=".25" transform="rotate(31 938 184)"/>
-  <circle cx="1094" cy="103" r="5" fill="#d9b779"/>
-  <circle cx="766" cy="223" r="4" fill="#b9a1ff"/>
-  <circle cx="1008" cy="290" r="3" fill="#eeeae1" fill-opacity=".8"/>
+  <circle cx="1094" cy="103" r="5" fill="#d9b779"/><circle cx="766" cy="223" r="4" fill="#b9a1ff"/><circle cx="1008" cy="290" r="3" fill="#eeeae1" fill-opacity=".8"/>
   <circle cx="944" cy="182" r="46" fill="#11101a" stroke="#d9b779" stroke-opacity=".7"/>
   <text x="944" y="179" text-anchor="middle" fill="#eeeae1" font-family="Georgia,serif" font-size="24">PT</text>
-  <text x="944" y="201" text-anchor="middle" fill="#a2a3ad" font-family="Arial,sans-serif" font-size="9" letter-spacing="2">BUILD / LEARN</text>
-  <rect x="72" y="58" width="11" height="11" rx="5.5" fill="#d9b779"/>
-  <text x="96" y="68" fill="#d9b779" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">CURIOUS FIRST · BUILDER ALWAYS</text>
-  <text x="68" y="173" fill="#eeeae1" font-family="Georgia,serif" font-size="78" font-weight="400" letter-spacing="-2">Poorvansh Tonk</text>
-  <text x="72" y="224" fill="#d9b779" font-family="Arial,sans-serif" font-size="21" font-weight="600" letter-spacing="1">I WON’T BUY IT. I’LL BUILD IT.</text>
-  <text x="72" y="270" fill="#c6c1cb" font-family="Arial,sans-serif" font-size="17">Founder @ Collabrio  ·  Computer Science &amp; AI  ·  Cybersecurity</text>
-  <rect x="72" y="319" width="190" height="38" rx="19" fill="#d9b779" fill-opacity=".08" stroke="#d9b779" stroke-opacity=".48"/>
-  <circle cx="94" cy="338" r="4" fill="#d9b779"/>
-  <text x="109" y="343" fill="#eeeae1" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">OPEN TO COLLAB</text>
-  <text x="1108" y="343" text-anchor="end" fill="#a2a3ad" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">IDEAS → SYSTEMS</text>
+  <text x="944" y="201" text-anchor="middle" fill="#a2a3ad" font-family="Arial,sans-serif" font-size="9" letter-spacing="2">SKILL ATLAS</text>
+  <text x="72" y="78" fill="#d9b779" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">POORVANSH TONK  /  TOOLKIT</text>
+  <text x="68" y="181" fill="#eeeae1" font-family="Georgia,serif" font-size="82" font-weight="400" letter-spacing="-2">The toolkit.</text>
+  <text x="72" y="233" fill="#c6c1cb" font-family="Arial,sans-serif" font-size="19">Technology, AI, security &amp; craft.</text>
+  <path d="M72 319H1128" stroke="#eeeae1" stroke-opacity=".13"/>
+  <text x="72" y="357" fill="#d9b779" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">07 DISCIPLINES</text>
+  <text x="1128" y="357" text-anchor="end" fill="#a2a3ad" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">DEVELOPMENT  ·  AI  ·  SECURITY  ·  CLOUD</text>
   <path d="M72 385H1128" stroke="#eeeae1" stroke-opacity=".13"/>
-  <text x="72" y="405" fill="#777783" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">PRODUCT  /  AI  /  SECURITY</text>
-  <text x="1128" y="405" text-anchor="end" fill="#777783" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">POORVANSH.VERCEL.APP</text>
+  <text x="72" y="405" fill="#777783" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">THE TOOLS &amp; SKILLS FROM MY PORTFOLIO</text>
 </svg>
