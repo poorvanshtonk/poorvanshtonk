@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="176" viewBox="0 0 1200 176" role="img" aria-labelledby="f-title">
+  <title id="f-title">Let's build something remarkable — Poorvansh Tonk</title>
+  <defs>
+    <style>
+      .f-sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", system-ui, sans-serif; }
+      .f-mono { font-family: "SF Mono", "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace; }
+
+      @keyframes horizonBreath {
+        0%, 100% { opacity: 0.72; transform: scaleX(1); }
+        50% { opacity: 1; transform: scaleX(1.06); }
+      }
+      .horizon { animation: horizonBreath 8s ease-in-out infinite; transform-origin: 600px 176px; }
+    </style>
+
+    <clipPath id="clip">
+      <rect width="1200" height="176" rx="22"/>
+    </clipPath>
+
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#070A12"/>
+      <stop offset="100%" stop-color="#0C1324"/>
+    </linearGradient>
+
+    <radialGradient id="auroraHorizon" cx="50%" cy="100%" r="68%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#818CF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#070A12" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0.18"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#E2ECFA"/>
+      <stop offset="100%" stop-color="#93C5FD"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="176" fill="url(#bg)"/>
+    <ellipse class="horizon" cx="600" cy="186" rx="540" ry="125" fill="url(#auroraHorizon)"/>
+
+    <text x="600" y="68" text-anchor="middle" fill="url(#titleGrad)" class="f-sans" font-size="30" font-weight="700" letter-spacing="-0.8">Have an ambitious problem? Let's build.</text>
+    <text x="600" y="102" text-anchor="middle" fill="#94A3B8" class="f-sans" font-size="15">Always open to sharp ideas, high-agency engineering, and builders who ship.</text>
+
+    <line x1="420" y1="126" x2="780" y2="126" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+    <text x="600" y="152" text-anchor="middle" fill="#64748B" class="f-mono" font-size="11" letter-spacing="2.8">STAY CURIOUS  ·  BUILD WITH INTENT  ·  SHIP</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="174.5" rx="21.5" fill="none" stroke="url(#rim)" stroke-width="1.2"/>
+</svg>

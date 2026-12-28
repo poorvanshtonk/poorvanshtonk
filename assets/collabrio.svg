@@ -1,10 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="210" viewBox="0 0 640 210">
-<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1420"/><stop offset="1" stop-color="#101F2D"/></linearGradient><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#00DDF5" stroke-opacity=".08"/></pattern></defs>
-<rect width="640" height="210" rx="16" fill="url(#b)"/><rect width="640" height="210" rx="16" fill="url(#g)"/>
-<g fill="none" stroke="#00DDF5" stroke-opacity=".55"><circle cx="490" cy="90" r="54"/><circle cx="490" cy="90" r="83" stroke-dasharray="3 7"/><ellipse cx="490" cy="90" rx="112" ry="36" transform="rotate(-25 490 90)"/><circle cx="490" cy="7" r="4" fill="#00DDF5"/></g>
-<text x="30" y="42" fill="#00DDF5" font-family="Arial" font-size="11" letter-spacing="3">01 / STARTUP ECOSYSTEM</text>
-<text x="28" y="112" fill="#F2F7FA" font-family="Arial" font-size="39" font-weight="700">COLLABRIO</text>
-<text x="30" y="145" fill="#B7C8D5" font-family="Arial" font-size="15">Where ideas meet execution.</text>
-<text x="30" y="184" fill="#71899B" font-family="monospace" font-size="11" letter-spacing="2">PRODUCT SYSTEMS  •  FOUNDERS  •  BUILDERS</text>
-<path d="M30 165H610" stroke="#00DDF5" stroke-opacity=".25"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="292" viewBox="0 0 590 292" role="img" aria-labelledby="c-title">
+  <title id="c-title">Collabrio BetaVerse — Startup Operating System</title>
+  <defs>
+    <style>
+      .f-sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", system-ui, sans-serif; }
+      .f-mono { font-family: "SF Mono", "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace; }
+
+      @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes glowPulse { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
+
+      .ring-1 { animation: spinSlow 24s linear infinite; transform-origin: 468px 118px; }
+      .ring-2 { animation: spinRev 16s linear infinite; transform-origin: 468px 118px; }
+      .core { animation: glowPulse 4s ease-in-out infinite; }
+    </style>
+
+    <clipPath id="clip">
+      <rect width="590" height="292" rx="22"/>
+    </clipPath>
+
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1322"/>
+      <stop offset="100%" stop-color="#060911"/>
+    </linearGradient>
+
+    <radialGradient id="aura" cx="80%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#060911" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="590" height="292" fill="url(#bg)"/>
+    <rect width="590" height="292" fill="url(#aura)"/>
+
+    <!-- Animated Startup Ecosystem Orbit Visual -->
+    <g class="ring-1">
+      <circle cx="468" cy="118" r="82" fill="none" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="4 8"/>
+      <circle cx="468" cy="36" r="4.5" fill="#38BDF8" filter="url(#glow)"/>
+      <circle cx="539" cy="159" r="3.5" fill="#818CF8"/>
+    </g>
+    <g class="ring-2">
+      <circle cx="468" cy="118" r="52" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+      <ellipse cx="468" cy="118" rx="76" ry="26" transform="rotate(-24 468 118)" fill="none" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2"/>
+      <circle cx="416" cy="118" r="3.5" fill="#34D399" filter="url(#glow)"/>
+    </g>
+    <circle class="core" cx="468" cy="118" r="18" fill="#38BDF8" fill-opacity="0.24" stroke="#38BDF8" stroke-width="1.2"/>
+    <circle cx="468" cy="118" r="5" fill="#E0F2FE" filter="url(#glow)"/>
+
+    <!-- Top Badge -->
+    <text x="32" y="46" fill="#38BDF8" class="f-mono" font-size="11" font-weight="600" letter-spacing="2">01 / STARTUP ECOSYSTEM</text>
+
+    <!-- Title & Tagline -->
+    <text x="32" y="94" fill="#F8FAFC" class="f-sans" font-size="32" font-weight="700" letter-spacing="-1">Collabrio BetaVerse</text>
+    <text x="32" y="122" fill="#7DD3FC" class="f-sans" font-size="14.5" font-weight="500">Where ideas meet execution.</text>
+
+    <!-- Description -->
+    <text x="32" y="158" fill="#94A3B8" class="f-sans" font-size="13.8">Building an operating system for startups —</text>
+    <text x="32" y="179" fill="#94A3B8" class="f-sans" font-size="13.8">uniting founders, builders, mentors &amp; opportunities.</text>
+
+    <!-- Glass Tag Pills -->
+    <g>
+      <rect x="32" y="210" width="96" height="26" rx="13" fill="#38BDF8" fill-opacity="0.10" stroke="#38BDF8" stroke-opacity="0.28"/>
+      <text x="80" y="227" text-anchor="middle" fill="#BAE6FD" class="f-mono" font-size="10.5" font-weight="600">STARTUP OS</text>
+
+      <rect x="136" y="210" width="66" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <text x="169" y="227" text-anchor="middle" fill="#CBD5E1" class="f-mono" font-size="10.5">REACT</text>
+
+      <rect x="210" y="210" width="96" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <text x="258" y="227" text-anchor="middle" fill="#CBD5E1" class="f-mono" font-size="10.5">TYPESCRIPT</text>
+    </g>
+
+    <!-- Bottom Bar -->
+    <line x1="32" y1="254" x2="558" y2="254" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="32" y="276" fill="#64748B" class="f-mono" font-size="11">collabrio.in</text>
+    <text x="558" y="276" text-anchor="end" fill="#38BDF8" class="f-sans" font-size="12.5" font-weight="600">Explore Platform  ↗</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="588.5" height="290.5" rx="21.5" fill="none" stroke="url(#rim)" stroke-width="1.3"/>
 </svg>

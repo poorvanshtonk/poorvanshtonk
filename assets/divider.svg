@@ -1,6 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="34" viewBox="0 0 1200 34">
-<defs><linearGradient id="l"><stop stop-color="#00DDF5" stop-opacity="0"/><stop offset=".5" stop-color="#00DDF5" stop-opacity=".75"/><stop offset="1" stop-color="#00DDF5" stop-opacity="0"/></linearGradient></defs>
-<path d="M0 17H1200" stroke="url(#l)" stroke-width="1"/>
-<path d="M20 17h42m1076 0h42" stroke="#00DDF5" stroke-width="2"/>
-<circle cx="600" cy="17" r="3" fill="#00DDF5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="presentation">
+  <defs>
+    <style>
+      @keyframes photonGlide {
+        0% { transform: translateX(-240px); opacity: 0; }
+        15% { opacity: 1; }
+        85% { opacity: 1; }
+        100% { transform: translateX(1240px); opacity: 0; }
+      }
+      .photon { animation: photonGlide 6.5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    </style>
+
+    <linearGradient id="baseLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="80%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="80%" stop-color="#C084FC" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="lineClip">
+      <rect x="0" y="0" width="1200" height="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#lineClip)">
+    <line x1="0" y1="12" x2="1200" y2="12" stroke="url(#baseLine)" stroke-width="1"/>
+    <rect class="photon" x="0" y="10.8" width="220" height="2.4" rx="1.2" fill="url(#beam)"/>
+  </g>
 </svg>

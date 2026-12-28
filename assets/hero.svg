@@ -1,37 +1,233 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
-<title id="title">Poorvansh Tonk — Digital Lab</title>
-<desc id="desc">Dark editorial banner with cyan technical grid, orbit lines and bold typography.</desc>
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#070B12"/><stop offset=".58" stop-color="#0B1824"/><stop offset="1" stop-color="#07111B"/>
-  </linearGradient>
-  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
-    <stop stop-color="#00E5FF" stop-opacity="0"/><stop offset=".5" stop-color="#00E5FF"/><stop offset="1" stop-color="#00E5FF" stop-opacity="0"/>
-  </linearGradient>
-  <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
-    <path d="M42 0H0V42" fill="none" stroke="#8BEFFF" stroke-opacity=".075" stroke-width="1"/>
-    <circle cx="0" cy="0" r="1.2" fill="#00DDF5" opacity=".25"/>
-  </pattern>
-  <radialGradient id="aura"><stop stop-color="#00CFEA" stop-opacity=".19"/><stop offset="1" stop-color="#00CFEA" stop-opacity="0"/></radialGradient>
-</defs>
-<rect width="1200" height="430" rx="22" fill="url(#bg)"/>
-<rect width="1200" height="430" rx="22" fill="url(#grid)"/>
-<ellipse cx="940" cy="190" rx="340" ry="280" fill="url(#aura)"/>
-<g fill="none" stroke="#00DDF5" stroke-opacity=".22">
-  <circle cx="975" cy="205" r="138"/><circle cx="975" cy="205" r="188" stroke-dasharray="3 9"/>
-  <ellipse cx="975" cy="205" rx="255" ry="82" transform="rotate(-28 975 205)"/>
-  <path d="M735 205h480M975 0v430" stroke-opacity=".12"/>
-</g>
-<g fill="#00DDF5">
-  <circle cx="975" cy="17" r="3"/><circle cx="1162" cy="205" r="3"/><circle cx="827" cy="91" r="2"/>
-</g>
-<path d="M0 345H1200" stroke="url(#glow)" stroke-width="2"/>
-<g font-family="Arial, Helvetica, sans-serif">
-  <text x="76" y="76" fill="#00DDF5" font-size="14" letter-spacing="5">INDEPENDENT BUILDER / INDIA</text>
-  <text x="70" y="204" fill="#F3F8FC" font-size="78" font-weight="800" letter-spacing="-3">POORVANSH</text>
-  <text x="74" y="278" fill="#F3F8FC" font-size="78" font-weight="800" letter-spacing="-3">TONK<tspan fill="#00DDF5">.</tspan></text>
-  <text x="77" y="322" fill="#B7C8D5" font-size="19" letter-spacing="2">CURIOUS BY DEFAULT. BUILDING BY CHOICE.</text>
-  <text x="77" y="390" fill="#6F8799" font-size="12" letter-spacing="3">AI  /  SECURITY  /  PRODUCT ENGINEERING  /  EXPERIMENTS</text>
-  <text x="1115" y="390" text-anchor="end" fill="#00DDF5" font-size="12" letter-spacing="2">PT—001</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Poorvansh Tonk — Builder, AI Systems &amp; Product Engineer</title>
+  <desc id="hero-desc">Premium obsidian titanium hero banner with animated aurora lighting and spatial orbital geometry.</desc>
+  <defs>
+    <style>
+      .f-sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", system-ui, sans-serif; }
+      .f-mono { font-family: "SF Mono", "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace; }
+
+      @keyframes auroraDrift1 {
+        0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.72; }
+        50% { transform: translate(-28px, 18px) scale(1.08); opacity: 0.95; }
+      }
+      @keyframes auroraDrift2 {
+        0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.55; }
+        50% { transform: translate(24px, -22px) scale(1.1); opacity: 0.85; }
+      }
+      @keyframes orbitSpinSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes orbitSpinRev {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes pulseBeacon {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(1.45); }
+      }
+      @keyframes floatSoft {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-7px); }
+      }
+      @keyframes floatSoftAlt {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(6px); }
+      }
+      @keyframes shimmerSweep {
+        0% { transform: translateX(-420px); opacity: 0; }
+        20% { opacity: 0.55; }
+        55% { opacity: 0.55; }
+        100% { transform: translateX(1320px); opacity: 0; }
+      }
+      @keyframes coreBreathe {
+        0%, 100% { opacity: 0.75; transform: scale(0.96); }
+        50% { opacity: 1; transform: scale(1.05); }
+      }
+
+      .aurora-1 { animation: auroraDrift1 14s ease-in-out infinite; transform-origin: 920px 180px; }
+      .aurora-2 { animation: auroraDrift2 18s ease-in-out infinite; transform-origin: 260px 360px; }
+      .orbit-cw { animation: orbitSpinSlow 36s linear infinite; transform-origin: 955px 210px; }
+      .orbit-ccw { animation: orbitSpinRev 24s linear infinite; transform-origin: 955px 210px; }
+      .beacon-ring { animation: pulseBeacon 2.4s ease-in-out infinite; transform-origin: 86px 76px; }
+      .float-1 { animation: floatSoft 6.5s ease-in-out infinite; }
+      .float-2 { animation: floatSoftAlt 7.5s ease-in-out infinite; }
+      .float-3 { animation: floatSoft 8.2s ease-in-out infinite 0.8s; }
+      .shimmer { animation: shimmerSweep 9s ease-in-out infinite; }
+      .core-pulse { animation: coreBreathe 5.5s ease-in-out infinite; transform-origin: 955px 210px; }
+    </style>
+
+    <clipPath id="cardClip">
+      <rect width="1200" height="440" rx="24"/>
+    </clipPath>
+
+    <linearGradient id="bgBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070C"/>
+      <stop offset="52%" stop-color="#0A101D"/>
+      <stop offset="100%" stop-color="#060911"/>
+    </linearGradient>
+
+    <linearGradient id="rimStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#818CF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    </linearGradient>
+
+    <radialGradient id="auroraBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#6366F1" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#05070C" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="auroraViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#05070C" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="coreOrb" cx="42%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.95"/>
+      <stop offset="28%" stop-color="#38BDF8" stop-opacity="0.72"/>
+      <stop offset="68%" stop-color="#6366F1" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0A101D" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="58%" stop-color="#E2ECFA"/>
+      <stop offset="100%" stop-color="#93C5FD"/>
+    </linearGradient>
+
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="52%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+
+    <linearGradient id="glassFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+    </linearGradient>
+
+    <linearGradient id="glassBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+
+    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="shimmerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="dotMatrix" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#94A3B8" opacity="0.16"/>
+    </pattern>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Obsidian Titanium Canvas -->
+    <rect width="1200" height="440" fill="url(#bgBase)"/>
+    <rect width="1200" height="440" fill="url(#dotMatrix)"/>
+
+    <!-- Ambient Breathing Aurora Mesh -->
+    <ellipse class="aurora-1" cx="940" cy="190" rx="370" ry="270" fill="url(#auroraBlue)"/>
+    <ellipse class="aurora-2" cx="240" cy="390" rx="340" ry="210" fill="url(#auroraViolet)"/>
+
+    <!-- Subtle Specular Sweep -->
+    <polygon class="shimmer" points="0,0 160,0 70,440 -90,440" fill="url(#shimmerGrad)"/>
+
+    <!-- Spatial Orbital Sculpture (Right Side) -->
+    <g>
+      <!-- Subtle Crosshair Axis -->
+      <line x1="760" y1="210" x2="1150" y2="210" stroke="#94A3B8" stroke-opacity="0.10" stroke-width="1"/>
+      <line x1="955" y1="30" x2="955" y2="390" stroke="#94A3B8" stroke-opacity="0.10" stroke-width="1"/>
+
+      <!-- Outer Orbit (Slow CW) -->
+      <g class="orbit-cw">
+        <circle cx="955" cy="210" r="152" fill="none" stroke="url(#accentGrad)" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="4 10"/>
+        <circle cx="955" cy="58" r="4.5" fill="#38BDF8" filter="url(#softGlow)"/>
+        <circle cx="1107" cy="210" r="3" fill="#C084FC" opacity="0.9"/>
+      </g>
+
+      <!-- Middle Orbit (CCW) -->
+      <g class="orbit-ccw">
+        <circle cx="955" cy="210" r="108" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+        <ellipse cx="955" cy="210" rx="140" ry="52" transform="rotate(-26 955 210)" fill="none" stroke="url(#accentGrad)" stroke-opacity="0.45" stroke-width="1.2"/>
+        <circle cx="847" cy="210" r="3.5" fill="#34D399" filter="url(#softGlow)"/>
+      </g>
+
+      <!-- Inner Glass Sphere Core -->
+      <g class="core-pulse">
+        <circle cx="955" cy="210" r="64" fill="url(#coreOrb)"/>
+        <circle cx="955" cy="210" r="56" fill="none" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1"/>
+        <circle cx="955" cy="210" r="16" fill="#FFFFFF" fill-opacity="0.88" filter="url(#softGlow)"/>
+      </g>
+
+      <!-- Floating Frosted Glass Micro-Cards -->
+      <g class="float-1">
+        <rect x="742" y="88" width="136" height="36" rx="18" fill="url(#glassFill)" stroke="url(#glassBorder)" stroke-width="1"/>
+        <circle cx="762" cy="106" r="4" fill="#38BDF8"/>
+        <text x="774" y="110" fill="#E2E8F0" class="f-mono" font-size="11" font-weight="600" letter-spacing="0.8">AI SYSTEMS</text>
+      </g>
+
+      <g class="float-2">
+        <rect x="1028" y="102" width="128" height="36" rx="18" fill="url(#glassFill)" stroke="url(#glassBorder)" stroke-width="1"/>
+        <circle cx="1048" cy="120" r="4" fill="#34D399"/>
+        <text x="1060" y="124" fill="#E2E8F0" class="f-mono" font-size="11" font-weight="600" letter-spacing="0.8">SECURITY</text>
+      </g>
+
+      <g class="float-3">
+        <rect x="786" y="294" width="154" height="36" rx="18" fill="url(#glassFill)" stroke="url(#glassBorder)" stroke-width="1"/>
+        <circle cx="806" cy="312" r="4" fill="#C084FC"/>
+        <text x="818" y="316" fill="#E2E8F0" class="f-mono" font-size="11" font-weight="600" letter-spacing="0.8">PRODUCT ENG</text>
+      </g>
+    </g>
+
+    <!-- Left Editorial Content -->
+    <g>
+      <!-- Live Status Pill -->
+      <rect x="64" y="58" width="298" height="36" rx="18" fill="url(#glassFill)" stroke="url(#glassBorder)" stroke-width="1"/>
+      <circle class="beacon-ring" cx="86" cy="76" r="6" fill="#34D399" opacity="0.35"/>
+      <circle cx="86" cy="76" r="3.5" fill="#34D399"/>
+      <text x="102" y="80" fill="#CBD5E1" class="f-mono" font-size="11.5" font-weight="500" letter-spacing="1.4">BUILDING IN PUBLIC  ·  INDIA</text>
+
+      <!-- Display Name -->
+      <text x="62" y="176" fill="url(#nameGrad)" class="f-sans" font-size="72" font-weight="700" letter-spacing="-2.4">Poorvansh Tonk</text>
+
+      <!-- Accent Subtitle -->
+      <text x="65" y="220" fill="url(#accentGrad)" class="f-sans" font-size="22" font-weight="600" letter-spacing="-0.3">Independent Builder · AI Systems · Cybersecurity</text>
+
+      <!-- Editorial Bio Line -->
+      <text x="65" y="264" fill="#94A3B8" class="f-sans" font-size="16.5" font-weight="400">
+        Taking complex systems apart to understand how they work —
+      </text>
+      <text x="65" y="290" fill="#94A3B8" class="f-sans" font-size="16.5" font-weight="400">
+        then shipping products, tools, and experiments people actually use.
+      </text>
+    </g>
+
+    <!-- Bottom Titanium Divider & Metadata Bar -->
+    <line x1="64" y1="356" x2="1136" y2="356" stroke="url(#beamGrad)" stroke-width="1"/>
+    <text x="64" y="394" fill="#64748B" class="f-mono" font-size="11.5" letter-spacing="1.8">NEWTON SCHOOL OF TECHNOLOGY × RISHIHOOD UNIVERSITY</text>
+    <text x="1136" y="394" text-anchor="end" fill="#94A3B8" class="f-mono" font-size="11.5" letter-spacing="1.6">FOUNDER @ COLLABRIO  ·  GOOGLE STUDENT AMBASSADOR</text>
+  </g>
+
+  <!-- Crisp Specular Rim -->
+  <rect x="0.75" y="0.75" width="1198.5" height="438.5" rx="23.5" fill="none" stroke="url(#rimStroke)" stroke-width="1.5"/>
 </svg>

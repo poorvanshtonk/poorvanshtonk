@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166" height="44" viewBox="0 0 166 44" role="img" aria-label="Email Me">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="164" height="42" rx="21" fill="url(#bg)" stroke="url(#rim)" stroke-width="1.2"/>
+  <path d="M22 17h14v10H22zM22 17l7 5.5 7-5.5" fill="none" stroke="#34D399" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="46" y="26.5" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.3">Say Hello  ↗</text>
+</svg>

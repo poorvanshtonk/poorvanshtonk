@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="312" viewBox="0 0 1200 312" role="img" aria-labelledby="bento-title">
+  <title id="bento-title">Overview, Live Telemetry, and Leadership</title>
+  <defs>
+    <style>
+      .f-sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", system-ui, sans-serif; }
+      .f-mono { font-family: "SF Mono", "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace; }
+
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.4; transform: scale(1.4); }
+      }
+      @keyframes eqBar1 { 0%, 100% { transform: scaleY(0.45); } 50% { transform: scaleY(1); } }
+      @keyframes eqBar2 { 0%, 100% { transform: scaleY(0.95); } 50% { transform: scaleY(0.35); } }
+      @keyframes eqBar3 { 0%, 100% { transform: scaleY(0.55); } 50% { transform: scaleY(1); } }
+      @keyframes eqBar4 { 0%, 100% { transform: scaleY(0.8); } 50% { transform: scaleY(0.4); } }
+
+      .cursor { animation: blink 1.1s steps(1) infinite; }
+      .dot-pulse { animation: pulseDot 2.2s ease-in-out infinite; transform-origin: 492px 46px; }
+      .b1 { animation: eqBar1 1.8s ease-in-out infinite; transform-origin: 762px 52px; }
+      .b2 { animation: eqBar2 1.4s ease-in-out infinite; transform-origin: 769px 52px; }
+      .b3 { animation: eqBar3 2.0s ease-in-out infinite; transform-origin: 776px 52px; }
+      .b4 { animation: eqBar4 1.6s ease-in-out infinite; transform-origin: 783px 52px; }
+    </style>
+
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B111E"/>
+      <stop offset="100%" stop-color="#070A12"/>
+    </linearGradient>
+
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="15%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B111E" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowMint" cx="85%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0B111E" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowViolet" cx="85%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B111E" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="pillBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+
+  <!-- CARD 1: MANIFESTO (Left, 444px) -->
+  <g>
+    <rect x="0.75" y="0.75" width="442.5" height="310.5" rx="20" fill="url(#cardBg)" stroke="url(#rim)" stroke-width="1.2"/>
+    <rect x="0.75" y="0.75" width="442.5" height="310.5" rx="20" fill="url(#glowCyan)"/>
+
+    <text x="32" y="46" fill="#38BDF8" class="f-mono" font-size="11" font-weight="600" letter-spacing="2">01 / PHILOSOPHY</text>
+    <text x="32" y="88" fill="#F8FAFC" class="f-sans" font-size="27" font-weight="700" letter-spacing="-0.8">Craft over noise.</text>
+
+    <text x="32" y="128" fill="#94A3B8" class="f-sans" font-size="14.5">I'm Poorvansh — a student, builder, and curious mind</text>
+    <text x="32" y="151" fill="#94A3B8" class="f-sans" font-size="14.5">drawn to where deep engineering meets real problems.</text>
+
+    <text x="32" y="188" fill="#94A3B8" class="f-sans" font-size="14.5">I care equally about the code beneath a system and</text>
+    <text x="32" y="211" fill="#94A3B8" class="f-sans" font-size="14.5">the product decisions behind what gets built &amp; why.</text>
+
+    <line x1="32" y1="244" x2="412" y2="244" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+    <text x="32" y="274" fill="#CBD5E1" class="f-sans" font-size="13" font-weight="500">Newton School of Technology × Rishihood University</text>
+    <text x="32" y="294" fill="#64748B" class="f-mono" font-size="10.5" letter-spacing="1.2">COMPUTER SCIENCE &amp; AI  ·  INDIA</text>
+  </g>
+
+  <!-- CARD 2: LIVE TELEMETRY (Center, 348px) -->
+  <g>
+    <rect x="462.75" y="0.75" width="348.5" height="310.5" rx="20" fill="url(#cardBg)" stroke="url(#rim)" stroke-width="1.2"/>
+    <rect x="462.75" y="0.75" width="348.5" height="310.5" rx="20" fill="url(#glowMint)"/>
+
+    <circle class="dot-pulse" cx="492" cy="46" r="5.5" fill="#34D399" opacity="0.35"/>
+    <circle cx="492" cy="46" r="3.2" fill="#34D399"/>
+    <text x="506" y="50" fill="#34D399" class="f-mono" font-size="11" font-weight="600" letter-spacing="1.8">LIVE TELEMETRY</text>
+
+    <!-- Mini Equalizer Bars -->
+    <rect class="b1" x="760" y="38" width="3.5" height="14" rx="1.75" fill="#34D399" opacity="0.85"/>
+    <rect class="b2" x="767" y="38" width="3.5" height="14" rx="1.75" fill="#38BDF8" opacity="0.85"/>
+    <rect class="b3" x="774" y="38" width="3.5" height="14" rx="1.75" fill="#818CF8" opacity="0.85"/>
+    <rect class="b4" x="781" y="38" width="3.5" height="14" rx="1.75" fill="#34D399" opacity="0.85"/>
+
+    <!-- Terminal Inner Panel -->
+    <rect x="486" y="74" width="302" height="210" rx="14" fill="#05080F" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+
+    <text x="506" y="108" fill="#64748B" class="f-mono" font-size="11.5">STATUS</text>
+    <text x="598" y="108" fill="#34D399" class="f-mono" font-size="12" font-weight="600">Shipping v2</text>
+
+    <line x1="506" y1="124" x2="768" y2="124" stroke="#FFFFFF" stroke-opacity="0.05"/>
+
+    <text x="506" y="149" fill="#64748B" class="f-mono" font-size="11.5">ORBIT</text>
+    <text x="598" y="149" fill="#E2E8F0" class="f-mono" font-size="12">AI · Security</text>
+
+    <line x1="506" y1="165" x2="768" y2="165" stroke="#FFFFFF" stroke-opacity="0.05"/>
+
+    <text x="506" y="190" fill="#64748B" class="f-mono" font-size="11.5">FOCUS</text>
+    <text x="598" y="190" fill="#E2E8F0" class="f-mono" font-size="12">Systems &amp; UX</text>
+
+    <line x1="506" y1="206" x2="768" y2="206" stroke="#FFFFFF" stroke-opacity="0.05"/>
+
+    <text x="506" y="231" fill="#64748B" class="f-mono" font-size="11.5">LOOP</text>
+    <text x="598" y="231" fill="#38BDF8" class="f-mono" font-size="12">Learn→Build→Ship</text>
+
+    <line x1="506" y1="247" x2="768" y2="247" stroke="#FFFFFF" stroke-opacity="0.05"/>
+
+    <text x="506" y="270" fill="#64748B" class="f-mono" font-size="11.5">$ next_build</text>
+    <rect class="cursor" x="600" y="259" width="8" height="14" rx="1.5" fill="#38BDF8"/>
+  </g>
+
+  <!-- CARD 3: BEYOND THE TERMINAL (Right, 370px) -->
+  <g>
+    <rect x="829.75" y="0.75" width="369.5" height="310.5" rx="20" fill="url(#cardBg)" stroke="url(#rim)" stroke-width="1.2"/>
+    <rect x="829.75" y="0.75" width="369.5" height="310.5" rx="20" fill="url(#glowViolet)"/>
+
+    <text x="858" y="46" fill="#C084FC" class="f-mono" font-size="11" font-weight="600" letter-spacing="2">02 / LEADERSHIP</text>
+
+    <!-- Row 1 -->
+    <rect x="854" y="68" width="320" height="66" rx="14" fill="url(#pillBg)" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+    <rect x="868" y="83" width="36" height="36" rx="10" fill="#38BDF8" fill-opacity="0.14"/>
+    <circle cx="886" cy="101" r="7" fill="none" stroke="#38BDF8" stroke-width="2"/>
+    <circle cx="886" cy="101" r="2.2" fill="#38BDF8"/>
+    <text x="916" y="97" fill="#F8FAFC" class="f-sans" font-size="14" font-weight="600">Google Student Ambassador</text>
+    <text x="916" y="117" fill="#8E9BB0" class="f-sans" font-size="12">Driving the student developer ecosystem</text>
+
+    <!-- Row 2 -->
+    <rect x="854" y="146" width="320" height="66" rx="14" fill="url(#pillBg)" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+    <rect x="868" y="161" width="36" height="36" rx="10" fill="#C084FC" fill-opacity="0.14"/>
+    <path d="M886 171l7 4v8l-7 4-7-4v-8z" fill="none" stroke="#C084FC" stroke-width="1.8"/>
+    <text x="916" y="175" fill="#F8FAFC" class="f-sans" font-size="14" font-weight="600">SOCS &amp; Hack The Hunt 3.0</text>
+    <text x="916" y="195" fill="#8E9BB0" class="f-sans" font-size="12">Community organizer &amp; overall event lead</text>
+
+    <!-- Row 3 -->
+    <rect x="854" y="224" width="320" height="66" rx="14" fill="url(#pillBg)" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+    <rect x="868" y="239" width="36" height="36" rx="10" fill="#34D399" fill-opacity="0.14"/>
+    <path d="M879 261l5-5 4 3 6-7" fill="none" stroke="#34D399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="916" y="253" fill="#F8FAFC" class="f-sans" font-size="14" font-weight="600">Founder &amp; Public Speaker</text>
+    <text x="916" y="273" fill="#8E9BB0" class="f-sans" font-size="12">Building Collabrio · Debate &amp; leadership</text>
+  </g>
+</svg>
