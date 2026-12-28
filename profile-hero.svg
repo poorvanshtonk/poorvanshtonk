@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+  <title id="title">Poorvansh Tonk — builder, founder, and AI student</title>
+  <desc id="desc">A dark editorial banner with lime accents, a subtle grid, and an abstract orbit graphic.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1011"/><stop offset="1" stop-color="#151b1a"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d5ff78"/><stop offset="1" stop-color="#83dba1"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#d5ff78" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="wash"><stop stop-color="#a2df75" stop-opacity=".16"/><stop offset="1" stop-color="#a2df75" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="380" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="380" rx="24" fill="url(#grid)"/>
+  <circle cx="958" cy="182" r="270" fill="url(#wash)"/>
+  <path d="M0 342H1200" stroke="#d5ff78" stroke-opacity=".16"/>
+  <text x="72" y="78" fill="#d5ff78" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="3">FOUNDER  /  BUILDER  /  STUDENT</text>
+  <text x="68" y="177" fill="#f3f5ef" font-family="Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-2">Poorvansh Tonk</text>
+  <text x="72" y="226" fill="#d5ff78" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="1.5">AI PRODUCTS  ·  CYBERSECURITY  ·  STARTUPS</text>
+  <text x="72" y="282" fill="#b7c0b9" font-family="Arial, sans-serif" font-size="19">I won’t buy it. I’ll build it.</text>
+  <g transform="translate(930 188)">
+    <circle r="125" fill="none" stroke="#d5ff78" stroke-opacity=".3"/>
+    <ellipse rx="125" ry="48" fill="none" stroke="#d5ff78" stroke-opacity=".52" transform="rotate(-34)"/>
+    <ellipse rx="125" ry="48" fill="none" stroke="#d5ff78" stroke-opacity=".28" transform="rotate(48)"/>
+    <circle r="58" fill="#151d17" stroke="url(#glow)" stroke-width="2"/>
+    <circle cx="88" cy="-82" r="8" fill="#d5ff78"/>
+    <circle cx="-112" cy="-34" r="6" fill="#8be2a0"/>
+    <circle cx="50" cy="108" r="5" fill="#e4f69a"/>
+    <text text-anchor="middle" y="-3" fill="#f3f5ef" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2">IDEAS</text>
+    <text text-anchor="middle" y="21" fill="#aeb8af" font-family="Arial, sans-serif" font-size="11" letter-spacing="2">INTO SYSTEMS</text>
+  </g>
+  <text x="72" y="355" fill="#8d9a90" font-family="Arial, sans-serif" font-size="12" letter-spacing="2">BUILDING COLLABRIO  ·  EXPLORING WHAT’S NEXT</text>
+</svg>
