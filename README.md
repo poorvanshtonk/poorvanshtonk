@@ -1,112 +1,66 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/poorvanshtonk/poorvanshtonk/main/banner.jpeg" />
-</p>
-
-<h1 align="center">Hi 👋, I'm Poorvansh Tonk</h1>
-
-<p align="center">
-  <b>AI Builder • Startup Enthusiast • Cybersecurity Explorer</b>
+  <img src="https://raw.githubusercontent.com/poorvanshtonk/poorvanshtonk/main/profile-hero.svg" alt="Poorvansh Tonk — founder, builder, and student exploring AI products, cybersecurity, and startups" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Building+AI+Products;Cybersecurity+Explorer;Startup+Mindset;Open+Source+Contributor" />
+  <a href="https://poorvansh.vercel.app">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://collabrio.in">Collabrio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/poorvansh-tonk-7170b8366/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://leetcode.com/u/poorvansh_tonk/">LeetCode</a> &nbsp;·&nbsp;
+  <a href="https://tryhackme.com/p/poorvansh21">TryHackMe</a>
 </p>
 
----
-## 🚀 About Me
+## Hey, I’m Poorvansh 👋
+
+Founder & CEO at **[Collabrio](https://collabrio.in)** and a **Computer Science & AI student** at Newton School of Technology / Rishihood University. I like turning ambitious ideas into useful products—especially where AI, security, and early-stage startups meet. Currently a Gemini Student Ambassador and General Secretary of the Society of Cyber Security.
+
+## Selected builds
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://collabrio.in">Collabrio</a></h3>
+      <p>A startup operating system helping founders and builders discover opportunities, form teams, and execute faster.</p>
+      <sub>React · Supabase · In progress</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/poorvanshtonk/Nexa-AI">Nexa-AI</a></h3>
+      <p>A chat interface for locally hosted LLMs, designed for private, offline AI workflows.</p>
+      <sub>React · Flask · Ollama · In progress</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/poorvanshtonk/SFRAA">SFRAA</a></h3>
+      <p>An agentic AI trust framework exploring reliability, risk assessment, and behavior analysis.</p>
+      <sub>Agentic AI · Security · Paused</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/poorvanshtonk/Phishing-URL-Detector">Phishing URL Detector</a></h3>
+      <p>An experimental first-pass URL scanner that flags suspicious and phishing links. Not a safety guarantee.</p>
+      <sub>Python · Web security · Interactive demo</sub>
+    </td>
+  </tr>
+</table>
+
+## Toolkit
 
 <p align="center">
-
-<img src="https://img.shields.io/badge/🧠_AI_Systems-Building_AI_Products-0A192F?style=for-the-badge&color=0A192F&labelColor=111827" />
-<img src="https://img.shields.io/badge/🔐_Cybersecurity-AI_Safety-0A192F?style=for-the-badge&color=0A192F&labelColor=111827" />
-<img src="https://img.shields.io/badge/🌍_Problem_Solving-Real_World-0A192F?style=for-the-badge&color=0A192F&labelColor=111827" />
-<img src="https://img.shields.io/badge/🚀_Startups-Building_%26_Scaling-0A192F?style=for-the-badge&color=0A192F&labelColor=111827" />
-
+  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,react,tailwind,nodejs,express,flask,postgres,mysql,mongodb,supabase,aws,gcp,docker,git&perline=8&theme=dark" alt="Python, TypeScript, JavaScript, React, Tailwind CSS, Node.js, Express, Flask, PostgreSQL, MySQL, MongoDB, Supabase, AWS, Google Cloud, Docker, and Git" />
 </p>
 
----
-## 🧠 Projects
+| Focus | Tools & topics |
+|---|---|
+| **AI & data** | Generative and agentic AI, local LLMs, Ollama, Pandas, Matplotlib |
+| **Security** | Kali Linux, Wireshark, Burp Suite, Nmap, TryHackMe, Hack The Box |
+| **Core CS** | Data structures & algorithms, networking, SQL |
 
-<p align="center">
+## A little more
 
-### 🤖 AI Chatbot  
-<sub>Local LLM chatbot using React + Flask + Ollama</sub>
+- 🎓 B.Tech in Computer Science & AI · 2025–2029
+- 🚀 Founder & CEO, [Collabrio](https://collabrio.in) · building product and community
+- 🛡️ General Secretary, Society of Cyber Security
+- 🌐 [Résumé](https://poorvansh.vercel.app/Poorvansh_Tonk_Resume.pdf)
 
-<br/>
-
-### 🛡️ Phishing URL Detector  
-<sub>Detects malicious URLs</sub>
-
-<br/>
-
-### 🔐 AI Trust Framework  
-<sub>AI safety & trust evaluation</sub>
-
-<br/>
-
-### 🚀 Startup Collabrio  
-<sub>Cofounder matching platform</sub>
-
-</p>
----
-
-## 🛠️ Tech Stack
-
-### 💻 Languages
-<p align="center">
-<img src="https://skillicons.dev/icons?i=js,python" />
-</p>
-
-### 🌐 Frontend
-<p align="center">
-<img src="https://skillicons.dev/icons?i=react,html,css" />
-</p>
-
-### ⚙️ Backend
-<p align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-### ☁️ Cloud & DevOps
-<p align="center">
-<img src="https://skillicons.dev/icons?i=aws,docker,githubactions" />
-</p>
-
-### 🗄️ Databases
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,postgres" />
-</p>
-
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=poorvanshtonk&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=poorvanshtonk&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 📈 Top Languages
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=poorvanshtonk&layout=compact />
-</p>
-
----
-
-## 🌐 Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/poorvansh-tonk-7170b8366/">LinkedIn</a> •
-  <a href="#">Portfolio</a> •
-  <a href="mailto:mr.poorvanshr@email.com">Email</a>
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/poorvanshtonk/poorvanshtonk/output/github-contribution-grid-snake.svg" />
-</p>
+<p align="center"><b>Have a bold idea, a security rabbit hole, or a team to build with?</b><br />
+<a href="mailto:mr.poorvansh@gmail.com">Let’s talk →</a></p>
