@@ -1,31 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
-  <title id="title">Poorvansh Tonk — toolkit</title>
-  <desc id="desc">A dark editorial skill-atlas banner in the portfolio palette of plum, cream, and warm gold.</desc>
+  <title id="title">The toolkit — Poorvansh Tonk</title>
+  <desc id="desc">An animated plum, cream, and gold skill constellation: 52 tools across seven disciplines.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#07080d"/><stop offset=".58" stop-color="#10101b"/><stop offset="1" stop-color="#1a0d21"/>
-    </linearGradient>
-    <radialGradient id="ambient"><stop stop-color="#51406e" stop-opacity=".42"/><stop offset="1" stop-color="#1b1c33" stop-opacity="0"/></radialGradient>
-    <pattern id="grain" width="54" height="54" patternUnits="userSpaceOnUse">
-      <circle cx="6" cy="8" r="1" fill="#eeeae1" fill-opacity=".22"/><circle cx="34" cy="27" r=".8" fill="#d9b779" fill-opacity=".25"/><circle cx="48" cy="6" r=".7" fill="#b9a1ff" fill-opacity=".28"/><circle cx="16" cy="45" r=".7" fill="#eeeae1" fill-opacity=".16"/>
-    </pattern>
-    <mask id="orbit-mask"><ellipse cx="936" cy="186" rx="252" ry="130" fill="white" transform="rotate(-17 936 186)"/></mask>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07080d"/><stop offset=".58" stop-color="#10101b"/><stop offset="1" stop-color="#211029"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#51406e" stop-opacity=".52"/><stop offset="1" stop-color="#1b1c33" stop-opacity="0"/></radialGradient>
+    <pattern id="dust" width="42" height="42" patternUnits="userSpaceOnUse"><circle cx="5" cy="7" r=".8" fill="#eeeae1" fill-opacity=".32"/><circle cx="28" cy="20" r=".7" fill="#d9b779" fill-opacity=".42"/><circle cx="16" cy="36" r=".65" fill="#b9a1ff" fill-opacity=".34"/></pattern>
+    <mask id="halo"><ellipse cx="950" cy="202" rx="264" ry="142" transform="rotate(-16 950 202)" fill="white"/></mask>
   </defs>
   <rect width="1200" height="420" rx="24" fill="url(#bg)"/>
-  <circle cx="948" cy="157" r="320" fill="url(#ambient)"/>
-  <rect x="665" y="32" width="535" height="302" fill="url(#grain)" mask="url(#orbit-mask)" opacity=".8"/>
-  <ellipse cx="938" cy="184" rx="244" ry="116" fill="none" stroke="#d9b779" stroke-opacity=".34" transform="rotate(-17 938 184)"/>
-  <ellipse cx="938" cy="184" rx="178" ry="80" fill="none" stroke="#b9a1ff" stroke-opacity=".25" transform="rotate(31 938 184)"/>
-  <circle cx="1094" cy="103" r="5" fill="#d9b779"/><circle cx="766" cy="223" r="4" fill="#b9a1ff"/><circle cx="1008" cy="290" r="3" fill="#eeeae1" fill-opacity=".8"/>
-  <circle cx="944" cy="182" r="46" fill="#11101a" stroke="#d9b779" stroke-opacity=".7"/>
-  <text x="944" y="179" text-anchor="middle" fill="#eeeae1" font-family="Georgia,serif" font-size="24">PT</text>
-  <text x="944" y="201" text-anchor="middle" fill="#a2a3ad" font-family="Arial,sans-serif" font-size="9" letter-spacing="2">SKILL ATLAS</text>
-  <text x="72" y="78" fill="#d9b779" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">POORVANSH TONK  /  TOOLKIT</text>
-  <text x="68" y="181" fill="#eeeae1" font-family="Georgia,serif" font-size="82" font-weight="400" letter-spacing="-2">The toolkit.</text>
-  <text x="72" y="233" fill="#c6c1cb" font-family="Arial,sans-serif" font-size="19">Technology, AI, security &amp; craft.</text>
-  <path d="M72 319H1128" stroke="#eeeae1" stroke-opacity=".13"/>
-  <text x="72" y="357" fill="#d9b779" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">07 DISCIPLINES</text>
-  <text x="1128" y="357" text-anchor="end" fill="#a2a3ad" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">DEVELOPMENT  ·  AI  ·  SECURITY  ·  CLOUD</text>
-  <path d="M72 385H1128" stroke="#eeeae1" stroke-opacity=".13"/>
-  <text x="72" y="405" fill="#777783" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">THE TOOLS &amp; SKILLS FROM MY PORTFOLIO</text>
+  <circle cx="953" cy="176" r="325" fill="url(#glow)"/>
+  <rect x="660" y="40" width="540" height="300" fill="url(#dust)" mask="url(#halo)" opacity=".8"/>
+  <ellipse cx="950" cy="202" rx="260" ry="124" fill="none" stroke="#d9b779" stroke-opacity=".36" transform="rotate(-16 950 202)"/>
+  <ellipse cx="950" cy="202" rx="203" ry="96" fill="none" stroke="#b9a1ff" stroke-opacity=".27" transform="rotate(29 950 202)"/>
+  <g>
+    <circle cx="1178" cy="175" r="5" fill="#d9b779"/>
+    <circle cx="720" cy="247" r="4" fill="#b9a1ff"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 950 202" to="360 950 202" dur="90s" repeatCount="indefinite"/>
+  </g>
+  <circle cx="1000" cy="202" r="98" fill="#0c0b12" fill-opacity=".88" stroke="#d9b779" stroke-opacity=".48"/>
+  <text x="1000" y="213" text-anchor="middle" fill="#eeeae1" font-family="Georgia,serif" font-size="98">52</text>
+  <text x="1000" y="239" text-anchor="middle" fill="#b9a1ff" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">TOOLS</text>
+  <text x="72" y="78" fill="#d9b779" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">POORVANSH TONK  /  FIELD GUIDE</text>
+  <text x="68" y="181" fill="#eeeae1" font-family="Georgia,serif" font-size="84" letter-spacing="-2">The toolkit.</text>
+  <text x="72" y="229" fill="#c6c1cb" font-family="Arial,sans-serif" font-size="19">Seven disciplines. One curious mind.</text>
+  <path d="M72 319H1128" stroke="#eeeae1" stroke-opacity=".14"/>
+  <text x="72" y="357" fill="#d9b779" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">DEVELOPMENT  ·  AI  ·  SECURITY  ·  CLOUD  ·  CRAFT</text>
+  <text x="1128" y="357" text-anchor="end" fill="#a2a3ad" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">EXPLORE BELOW ↓</text>
+  <path d="M72 385H1128" stroke="#eeeae1" stroke-opacity=".14"/>
+  <text x="72" y="405" fill="#777783" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">A VISUAL INDEX OF MY PORTFOLIO TOOLKIT</text>
+  <text x="1128" y="405" text-anchor="end" fill="#777783" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">01 — 07</text>
 </svg>
